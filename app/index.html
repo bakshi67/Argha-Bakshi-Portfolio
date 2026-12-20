@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Argha Bakshi | AI &amp; Full-Stack Developer — Built Live</title>
+  <meta name="description" content="Argha Bakshi — Research Intern at India Internet Foundation, AI & Full-Stack Developer building Deep Learning, Data Engineering, and Multi-Agent systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800;100,700;100,800;100,900&family=Caveat+Brush&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="agent-stage" aria-hidden="true"></div>
+  <div id="agent-cursor-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="top-nav container">
+      <a href="#hero" class="brand" data-build="fade" data-label="Brand">
+        <span class="brand-mark">A</span>
+        <span class="brand-name">ARGHA<span class="dot">.</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#projects" data-build="text" data-label="Nav">Projects</a></li>
+        <li><a href="#about" data-build="text" data-label="Nav">About</a></li>
+        <li><a href="#journey" data-build="text" data-label="Nav">Journey</a></li>
+        <li><a href="#contact" data-build="text" data-label="Nav">Contact</a></li>
+      </ul>
+      <a href="mailto:bakshiargha67@gmail.com" class="nav-cta" data-build="text" data-label="CTA">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="sub-strip container">
+      <div class="sub-left">
+        <span class="sub-kicker" data-build="text" data-label="Role">AI &amp; FULL-STACK DEVELOPER</span>
+        <span class="sub-meta" data-build="text" data-label="Tags">DATA PIPELINES · DEEP LEARNING · AGENTS</span>
+      </div>
+      <div class="sub-right" data-build="fade" data-label="Status">
+        <span class="pulse-dot"></span>
+        <span>RESEARCH INTERN · INDIA INTERNET FOUNDATION</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero container" data-section="hero">
+      <div class="hero-word-wrap" data-build="wipe" data-label="PORTFOLIO">
+        <div class="hero-word" aria-label="PORTFOLIO">
+          <span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hi-script" data-build="text" data-label="Script">Hi, I'm</p>
+          <h1 class="hero-name" data-build="text" data-label="Name">ARGHA<span class="sq-dot">.</span></h1>
+          <p class="hero-role" data-build="text" data-label="Role">AI &amp; DATA ENGINEER</p>
+          <p class="hero-intro" data-build="text" data-label="Intro">Building Internet-scale ETL pipelines, explainable deep learning, and multi-agent AI systems from Kolkata.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-orange" data-build="text" data-label="Button">See projects</a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap" data-build="picture" data-label="Portrait">
+          <img src="./me.webp" alt="Argha Bakshi portrait" class="hero-portrait" />
+        </div>
+
+        <div class="hero-right">
+          <p class="hero-motto" data-build="text" data-label="Line">Every repeated task. One pipeline.</p>
+          <div class="stat-box" data-build="number" data-target="12" data-suffix="+" data-label="Repos">
+            <span class="stat-num">12+</span>
+            <span class="stat-lbl">Public repos &amp; AI builds</span>
+          </div>
+          <div class="stat-box" data-build="number" data-target="9" data-suffix="x" data-label="Speedup">
+            <span class="stat-num">9x</span>
+            <span class="stat-lbl">Hybrid RL-NSGA optimization</span>
+          </div>
+          <div class="stat-box" data-build="number" data-target="8.67" data-decimals="2" data-label="CGPA">
+            <span class="stat-num">8.67</span>
+            <span class="stat-lbl">B.Tech CSE · IEM Kolkata</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 PROJECTS -->
+    <section id="projects" class="section container" data-section="projects">
+      <div class="sec-head">
+        <span class="sec-num" data-build="text" data-label="Index">01</span>
+        <h2 class="sec-title" data-build="text" data-label="Heading">PROJECTS</h2>
+      </div>
+
+      <div class="projects-controls">
+        <div class="filter-tabs" role="tablist">
+          <button class="tab-btn active" data-filter="all" data-build="fade" data-label="Tab">All</button>
+          <button class="tab-btn" data-filter="ai" data-build="fade" data-label="Tab">AI / XAI</button>
+          <button class="tab-btn" data-filter="data" data-build="fade" data-label="Tab">Data &amp; Security</button>
+          <button class="tab-btn" data-filter="fullstack" data-build="fade" data-label="Tab">Full-Stack</button>
+        </div>
+        <div class="search-wrap" data-build="fade" data-label="Search">
+          <input id="project-search" type="search" placeholder="Search projects, stack..." aria-label="Search projects" />
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="ai" data-keywords="pytorch xai mqtt ecg ppg spo2 medical final year" data-build="card" data-helpers="2" data-label="Project Card">
+          <div class="app-screen">
+            <div class="screen-bar">
+              <span class="scr-dots"><i></i><i></i><i></i></span>
+              <span class="scr-url">eshe://telemetry.stream</span>
+              <span class="scr-pill">MQTT LIVE</span>
+            </div>
+            <div class="screen-body telemetry-ui">
+              <div class="scr-row">
+                <span class="scr-tag">ECG + PPG + SpO2</span>
+                <span class="scr-val">CAESP 0.94</span>
+              </div>
+              <div class="wave-bars">
+                <span style="height:40%"></span><span style="height:82%"></span><span style="height:55%"></span>
+                <span style="height:95%"></span><span style="height:35%"></span><span style="height:70%"></span>
+                <span style="height:88%"></span><span style="height:48%"></span><span style="height:76%"></span>
+              </div>
+              <div class="scr-foot"><span>SHAP Attribution</span><span>Bandwidth -68%</span></div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="p-type" data-build="text" data-label="Type">AI · XAI · MQTT</span>
+            <span class="p-year" data-build="text" data-label="Year">2026</span>
+          </div>
+          <h3 data-build="text" data-label="Title">Explainable Semantic RPM</h3>
+          <p data-build="text" data-label="Summary">Multimodal ECG/PPG/SpO2 deep learning with SHAP/Captum prioritization over MQTT.</p>
+          <a href="https://github.com/bakshi67/final-year-project-" target="_blank" rel="noopener" class="p-link" data-build="text" data-label="Link">View repository ↗</a>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="fullstack ai" data-keywords="videomind rag multi-agent python typescript chromadb gemini" data-build="card" data-helpers="2" data-label="Project Card">
+          <div class="app-screen">
+            <div class="screen-bar">
+              <span class="scr-dots"><i></i><i></i><i></i></span>
+              <span class="scr-url">videomind.local/rag</span>
+              <span class="scr-pill">8 AGENTS</span>
+            </div>
+            <div class="screen-body rag-ui">
+              <div class="rag-msg">Transcript → Topic → Synthesis</div>
+              <div class="rag-chip-row">
+                <span>[04:12]</span><span>[11:48]</span><span>[19:05]</span>
+              </div>
+              <div class="rag-out">PDF + DOCX Report Ready · Grounded Q&amp;A</div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="p-type" data-build="text" data-label="Type">MULTI-AGENT · RAG</span>
+            <span class="p-year" data-build="text" data-label="Year">2026</span>
+          </div>
+          <h3 data-build="text" data-label="Title">VideoMind AI</h3>
+          <p data-build="text" data-label="Summary">Autonomous YouTube knowledge pipeline generating PDF reports and timestamped RAG chat.</p>
+          <a href="https://github.com/bakshi67/videomind-ai" target="_blank" rel="noopener" class="p-link" data-build="text" data-label="Link">View repository ↗</a>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="data fullstack" data-keywords="nids django shap random forest isolation forest security cybersecurity" data-build="card" data-helpers="2" data-label="Project Card">
+          <div class="app-screen">
+            <div class="screen-bar">
+              <span class="scr-dots"><i></i><i></i><i></i></span>
+              <span class="scr-url">nids://threat.monitor</span>
+              <span class="scr-pill">91.8% F1</span>
+            </div>
+            <div class="screen-body nids-ui">
+              <div class="nids-row"><span>RF Stage 1</span><span class="bar"><i style="width:92%"></i></span></div>
+              <div class="nids-row"><span>IF Anomaly</span><span class="bar"><i style="width:76%"></i></span></div>
+              <div class="scr-foot"><span>UNSW-NB15 · KDDCup99</span><span>FPR &lt; 7%</span></div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="p-type" data-build="text" data-label="Type">DJANGO · ML · SHAP</span>
+            <span class="p-year" data-build="text" data-label="Year">2026</span>
+          </div>
+          <h3 data-build="text" data-label="Title">Hybrid AI-Based NIDS</h3>
+          <p data-build="text" data-label="Summary">Two-stage Random + Isolation Forest intrusion detector with live Django &amp; SHAP dashboard.</p>
+          <a href="https://github.com/bakshi67/Hybrid-AI-Based-Network-Intrusion-Detection-System-NIDS-" target="_blank" rel="noopener" class="p-link" data-build="text" data-label="Link">View repository ↗</a>
+        </article>
+      </div>
+
+      <!-- Compact Secondary Projects Strip -->
+      <div class="more-projects">
+        <a class="mini-proj" href="https://github.com/bakshi67/road-hazard-detection" target="_blank" rel="noopener" data-category="ai" data-keywords="yolov8 opencv adas grad-cam road hazard pothole" data-build="fade" data-label="Mini Card">
+          <span class="mini-name">Road Hazard ADAS (YOLOv8)</span>
+          <span class="mini-desc">Severity scoring, Road Risk Index &amp; Grad-CAM</span>
+        </a>
+        <a class="mini-proj" href="https://github.com/bakshi67/ai-interview-preparation-platform" target="_blank" rel="noopener" data-category="fullstack ai" data-keywords="typescript react gemini interview speech" data-build="fade" data-label="Mini Card">
+          <span class="mini-name">AI Interview Prep Platform</span>
+          <span class="mini-desc">Real-time mock interviews with Gemini feedback</span>
+        </a>
+        <a class="mini-proj" href="https://github.com/bakshi67/hackathon_eval" target="_blank" rel="noopener" data-category="data fullstack" data-keywords="frappe python javascript evaluation" data-build="fade" data-label="Mini Card">
+          <span class="mini-name">Hackathon Eval (Frappe)</span>
+          <span class="mini-desc">3-tier scoring system for 562 teams</span>
+        </a>
+      </div>
+
+      <!-- FROM DRAFT TO LIVE SLIDER -->
+      <div class="draft-live-wrap" data-build="slider" data-helpers="3" data-label="Draft-to-Live">
+        <div class="dl-head">
+          <h3 data-build="text" data-label="Slider Title">From draft. <span class="orange">To live.</span></h3>
+          <span class="dl-hint">Drag handle to inspect wireframe → production UI</span>
+        </div>
+        <div class="dl-stage" id="dl-stage">
+          <!-- Live Layer (bottom) -->
+          <div class="dl-pane dl-live">
+            <div class="dl-app">
+              <div class="dl-nav"><span>IIF · DNS &amp; WHOIS ETL</span><span class="live-badge">DAG ACTIVE</span></div>
+              <div class="dl-metrics">
+                <div class="dl-stat"><strong>RSSAC002</strong><span>Root server metrics</span></div>
+                <div class="dl-stat"><strong>Airflow</strong><span>Automated ingestion</span></div>
+                <div class="dl-stat"><strong>PostgreSQL</strong><span>Validated warehouse</span></div>
+              </div>
+              <div class="dl-bars">
+                <span>MinIO Object Store</span>
+                <div class="dl-track"><div class="dl-fill" style="width:84%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Draft Wireframe Layer (clipped left) -->
+          <div class="dl-pane dl-draft" id="dl-draft">
+            <div class="dl-app wire">
+              <div class="dl-nav"><span>[PIPELINE HEADER]</span><span class="wire-badge">DRAFT</span></div>
+              <div class="dl-metrics">
+                <div class="dl-stat"><strong>BOX_01</strong><span>metric_slot</span></div>
+                <div class="dl-stat"><strong>BOX_02</strong><span>scheduler_slot</span></div>
+                <div class="dl-stat"><strong>BOX_03</strong><span>db_slot</span></div>
+              </div>
+              <div class="dl-bars">
+                <span>[STORAGE_PROGRESS]</span>
+                <div class="dl-track"><div class="dl-fill" style="width:52%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dl-divider" id="dl-divider" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Compare draft wireframe and live screen">
+            <div class="dl-handle">⇄</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 ABOUT -->
+    <section id="about" class="section container" data-section="about">
+      <div class="sec-head">
+        <span class="sec-num" data-build="text" data-label="Index">02</span>
+        <h2 class="sec-title" data-build="text" data-label="Heading">ABOUT</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-bio-col">
+          <p class="about-lead" data-build="text" data-label="Bio">CS&amp;E undergraduate at IEM Kolkata and Research Intern at India Internet Foundation, building automated Internet-infrastructure ETL pipelines, explainable ML models, and full-stack AI apps.</p>
+
+          <div class="stack-chips">
+            <span data-build="fade" data-label="Chip">Python</span>
+            <span data-build="fade" data-label="Chip">Apache Airflow</span>
+            <span data-build="fade" data-label="Chip">PostgreSQL</span>
+            <span data-build="fade" data-label="Chip">MinIO</span>
+            <span data-build="fade" data-label="Chip">Docker</span>
+            <span data-build="fade" data-label="Chip">SQL</span>
+            <span data-build="fade" data-label="Chip">PyTorch</span>
+            <span data-build="fade" data-label="Chip">YOLOv8</span>
+            <span data-build="fade" data-label="Chip">Django</span>
+            <span data-build="fade" data-label="Chip">React</span>
+            <span data-build="fade" data-label="Chip">TypeScript</span>
+            <span data-build="fade" data-label="Chip">Git</span>
+          </div>
+
+          <div class="quote-card" data-build="card" data-helpers="2" data-label="Quote Card">
+            <p class="quote-text" data-build="text" data-label="Quote">“Build systems that explain what they decide, automate what repeats, and hold up on real data.”</p>
+            <span class="quote-author" data-build="text" data-label="Author">— Argha Bakshi</span>
+          </div>
+        </div>
+
+        <div class="steps-col">
+          <h3 class="sub-h3" data-build="text" data-label="Subhead">From idea to live</h3>
+          <ol class="idea-steps">
+            <li data-build="fade" data-label="Step"><span class="st-n">01</span><div><strong>Ingest &amp; clean</strong><p>Normalize raw telemetry, WHOIS feeds, or sensor waveforms.</p></div></li>
+            <li data-build="fade" data-label="Step"><span class="st-n">02</span><div><strong>Model &amp; explain</strong><p>Pair deep networks or ensembles with SHAP / Grad-CAM.</p></div></li>
+            <li data-build="fade" data-label="Step"><span class="st-n">03</span><div><strong>Automate ETL</strong><p>Schedule reproducible Airflow DAGs with SQL validation.</p></div></li>
+            <li data-build="fade" data-label="Step"><span class="st-n">04</span><div><strong>Containerize</strong><p>Package Postgres, MinIO, and APIs cleanly with Docker.</p></div></li>
+            <li data-build="fade" data-label="Step"><span class="st-n">05</span><div><strong>Ship interface</strong><p>Deliver fast dashboards and interactive visualizations.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 JOURNEY -->
+    <section id="journey" class="section container" data-section="journey">
+      <div class="sec-head">
+        <span class="sec-num" data-build="text" data-label="Index">03</span>
+        <h2 class="sec-title" data-build="text" data-label="Heading">JOURNEY</h2>
+      </div>
+
+      <div class="journey-list">
+        <!-- NEW EXPERIENCE: INDIA INTERNET FOUNDATION -->
+        <div class="journey-item open" data-build="card" data-helpers="2" data-label="Experience">
+          <button class="j-trigger" type="button" aria-expanded="true">
+            <div class="j-left">
+              <span class="j-role" data-build="text" data-label="Role">Research Intern</span>
+              <span class="j-org" data-build="text" data-label="Company">India Internet Foundation</span>
+            </div>
+            <div class="j-right">
+              <span class="j-date" data-build="text" data-label="Dates">Aug 2026 – Present</span>
+              <span class="j-toggle">+</span>
+            </div>
+          </button>
+          <div class="j-body">
+            <ul>
+              <li data-build="text" data-label="Bullet">Worked on Internet infrastructure data engineering projects, developing automated ETL pipelines for WHOIS data ingestion and RSSAC002 DNS root server metrics collection.</li>
+              <li data-build="text" data-label="Bullet">Contributed to data processing, validation, PostgreSQL database management, and analytics using Python, Apache Airflow, MinIO, Docker, and SQL.</li>
+              <li data-build="text" data-label="Bullet">Also worked on IETF meeting data analytics and visualization.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="journey-item" data-build="card" data-helpers="2" data-label="Experience">
+          <button class="j-trigger" type="button" aria-expanded="false">
+            <div class="j-left">
+              <span class="j-role" data-build="text" data-label="Role">IoT Embedded System Development Intern</span>
+              <span class="j-org" data-build="text" data-label="Company">Jadavpur University · Kolkata</span>
+            </div>
+            <div class="j-right">
+              <span class="j-date" data-build="text" data-label="Dates">May 2025 – Jun 2025</span>
+              <span class="j-toggle">+</span>
+            </div>
+          </button>
+          <div class="j-body">
+            <ul>
+              <li>Engineered firmware for real-time sensor data acquisition using Arduino microcontrollers, reducing prototype iteration time by 30%.</li>
+              <li>Implemented and calibrated I2C, SPI, and UART protocols, improving data reliability across 3+ active research prototypes.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="journey-item" data-build="card" data-helpers="1" data-label="Experience">
+          <button class="j-trigger" type="button" aria-expanded="false">
+            <div class="j-left">
+              <span class="j-role" data-build="text" data-label="Role">UAV Bootcamp Participant</span>
+              <span class="j-org" data-build="text" data-label="Company">NIT Durgapur</span>
+            </div>
+            <div class="j-right">
+              <span class="j-date" data-build="text" data-label="Dates">Jan 2025</span>
+              <span class="j-toggle">+</span>
+            </div>
+          </button>
+          <div class="j-body">
+            <ul>
+              <li>Collaborated in a 5-person team to design, prototype, and flight-test an autonomous UAV navigation system in a 3-day intensive bootcamp.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="journey-item" data-build="card" data-helpers="1" data-label="Education">
+          <button class="j-trigger" type="button" aria-expanded="false">
+            <div class="j-left">
+              <span class="j-role" data-build="text" data-label="Degree">B.Tech in Computer Science &amp; Engineering (CGPA 8.67)</span>
+              <span class="j-org" data-build="text" data-label="School">Institute of Engineering and Management (IEM), Kolkata</span>
+            </div>
+            <div class="j-right">
+              <span class="j-date" data-build="text" data-label="Dates">2023 – 2027</span>
+              <span class="j-toggle">+</span>
+            </div>
+          </button>
+          <div class="j-body">
+            <ul>
+              <li>Rahara Ramakrishna Mission Boys' Home High School — Higher Secondary (91.4%, 2022) &amp; Secondary (94.85%, 2020).</li>
+              <li>Certifications: Coursera (System Security Design, Classical Cryptosystems), NPTEL (ML, Blockchain), LinkedIn Learning (Agile/Scrum).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 CONTACT -->
+    <section id="contact" class="section container" data-section="contact">
+      <div class="sec-head">
+        <span class="sec-num" data-build="text" data-label="Index">04</span>
+        <h2 class="sec-title" data-build="text" data-label="Heading">CONTACT</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-rows">
+          <a class="contact-row" href="mailto:bakshiargha67@gmail.com" data-build="fade" data-label="Email">
+            <span class="c-lbl">Email</span>
+            <span class="c-val">bakshiargha67@gmail.com</span>
+            <span class="c-arr">↗</span>
+          </a>
+          <a class="contact-row" href="https://github.com/bakshi67" target="_blank" rel="noopener" data-build="fade" data-label="GitHub">
+            <span class="c-lbl">GitHub</span>
+            <span class="c-val">github.com/bakshi67</span>
+            <span class="c-arr">↗</span>
+          </a>
+          <a class="contact-row" href="https://linkedin.com/in/argha-bakshi-137175352" target="_blank" rel="noopener" data-build="fade" data-label="LinkedIn">
+            <span class="c-lbl">LinkedIn</span>
+            <span class="c-val">linkedin.com/in/argha-bakshi-137175352</span>
+            <span class="c-arr">↗</span>
+          </a>
+        </div>
+
+        <div class="built-live-card" data-build="card" data-helpers="2" data-label="Built Live">
+          <span class="bl-kicker">MULTI-AGENT BUILD</span>
+          <h3 data-build="text" data-label="Card Title">Built live.</h3>
+          <p data-build="text" data-label="Card Copy">Watch the cursor squad assemble every box, stat, and section from scratch, or add <code>?film</code> to auto-scroll.</p>
+          <div class="bl-actions">
+            <button type="button" class="btn-orange" id="replay-card-btn">Replay build</button>
+            <button type="button" class="btn-ghost" id="film-toggle-btn">Film mode (F)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container" data-section="footer">
+    <span data-build="text" data-label="Footer">© 2026 Argha Bakshi · Kolkata, India</span>
+    <span data-build="text" data-label="Footer">Built with Vite · GSAP · Lenis</span>
+  </footer>
+
+  <!-- Bottom Live Agent Status Bar -->
+  <div class="agent-bar" id="agent-bar" role="status" aria-live="polite">
+    <div class="ab-dots" id="ab-dots"></div>
+    <span class="ab-agents" id="ab-agents">18 agents</span>
+    <span class="ab-layers" id="ab-layers">0 / 0 layers</span>
+    <div class="ab-progress"><div class="ab-progress-fill" id="ab-progress-fill"></div></div>
+    <span class="ab-status building" id="ab-status">Building</span>
+    <button type="button" class="ab-replay" id="ab-replay" title="Replay build">↻</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
